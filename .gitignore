@@ -1,0 +1,11 @@
+# Dependencies
+node_modules/
+# Logs and env files
+*.log
+.env
+# OS / editor files
+.DS_Store
+.vscode/
+.idea/
+# Build output
+dist/
